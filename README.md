@@ -1,7 +1,7 @@
 
-# PHP ToDo App
+# PHP Todo App
 
-## Live Demo:  [ToDo App](https://todoo-app.infinityfreeapp.com)
+## Live Demo:  [Todo App](https://todoo-app.infinityfreeapp.com)
 
 A simple PHP-based todo system that allows users to **add, manage and delete tasks**.  
 
